@@ -124,16 +124,16 @@ TerminalWarriors/
 ```
 
 here are a few pictures of how the game actually looks:
-##Main Menu
+###Main Menu
 <img width="757" height="469" alt="mainmenu" src="https://github.com/user-attachments/assets/b140b537-27e9-4230-bab0-d35783906a54" />
 
-##User Interface
+###User Interface
 <img width="782" height="479" alt="interface" src="https://github.com/user-attachments/assets/23104672-a231-4b21-851f-fffefc729c6d" />
 
-##combat
+###combat
 
 <img width="778" height="476" alt="combat" src="https://github.com/user-attachments/assets/06cc7c6c-3d70-4819-abed-c3328aaf4755" />
 
-##DeathMenu
+###DeathMenu
 
 <img width="652" height="393" alt="GameOverMenu" src="https://github.com/user-attachments/assets/80e9aa83-6fc2-4415-9f34-f3b0a0927a7a" />
