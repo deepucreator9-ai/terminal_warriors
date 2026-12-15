@@ -1,0 +1,117 @@
+[
+  {
+    "Id": "knight",
+    "Name": "Kernel Knight",
+    "Tag": "K",
+    "Role": "Frontline Bruiser // Knockback & Firewalls",
+    "MaxHP": 48,
+    "MaxRAM": 4,
+    "MaxMP": 2,
+    "StartShield": 6,
+    "Skills": [
+      {
+        "Key": "1",
+        "Name": "Ping-Target",
+        "PipeTag": "SCAN",
+        "Cost": 1,
+        "Range": 4,
+        "Damage": 4,
+        "TargetType": "Enemy",
+        "Effect": "Scan",
+        "Desc": "4 dmg + marks [SCANNED]. Pipes into melee/ults for +50% CRIT."
+      },
+      {
+        "Key": "2",
+        "Name": "Shield-Bash",
+        "PipeTag": "BASH",
+        "Cost": 2,
+        "Range": 1,
+        "Damage": 8,
+        "Knockback": 2,
+        "TargetType": "Enemy",
+        "Effect": "Knockback",
+        "Desc": "8 dmg + Knockback 2. Slams into Firewalls/Walls/Leaks (+6 CRASH)."
+      },
+      {
+        "Key": "3",
+        "Name": "Deploy-Wall",
+        "PipeTag": "WALL",
+        "Cost": 1,
+        "Range": 2,
+        "Damage": 0,
+        "TargetType": "Empty",
+        "Effect": "Wall",
+        "Desc": "Spawns a Firewall (#) cover tile and grants +6 Shield."
+      },
+      {
+        "Key": "4",
+        "Name": "Force-Flush",
+        "PipeTag": "FLUSH",
+        "Cost": 2,
+        "Range": 0,
+        "Damage": 7,
+        "TargetType": "Self",
+        "Effect": "FlushUlt",
+        "Overclock": true,
+        "Desc": "OVERCLOCK ULT: AoE pulse + detonates ALL [SCANNED]/[CORRUPT] foes."
+      }
+    ]
+  },
+  {
+    "Id": "rogue",
+    "Name": "Rootkit Rogue",
+    "Tag": "R",
+    "Role": "Stealth Assassin // Phase-Blink & Corruption",
+    "MaxHP": 36,
+    "MaxRAM": 4,
+    "MaxMP": 3,
+    "StartShield": 2,
+    "Skills": [
+      {
+        "Key": "1",
+        "Name": "Inject-Malware",
+        "PipeTag": "INJECT",
+        "Cost": 1,
+        "Range": 3,
+        "Damage": 5,
+        "TargetType": "Enemy",
+        "Effect": "Corrupt",
+        "Desc": "5 dmg + applies [CORRUPT] (3 DoT/turn). Pipes into Slice/Exec."
+      },
+      {
+        "Key": "2",
+        "Name": "Phase-Blink",
+        "PipeTag": "BLINK",
+        "Cost": 1,
+        "Range": 3,
+        "Damage": 0,
+        "TargetType": "Empty",
+        "Effect": "Blink",
+        "Desc": "Teleport up to 3 tiles + gains [CLOAK] (+50% next attack dmg)."
+      },
+      {
+        "Key": "3",
+        "Name": "Kernel-Slice",
+        "PipeTag": "SLICE",
+        "Cost": 2,
+        "Range": 1,
+        "Damage": 9,
+        "TargetType": "Enemy",
+        "Effect": "Slice",
+        "Desc": "9 dmg (+5 bonus if target is [CORRUPT])."
+      },
+      {
+        "Key": "4",
+        "Name": "ZeroDay-Exec",
+        "PipeTag": "EXEC",
+        "Cost": 2,
+        "Range": 2,
+        "Damage": 10,
+        "TargetType": "Enemy",
+        "Effect": "ExecUlt",
+        "Overclock": true,
+        "Desc": "OVERCLOCK ULT: +4 dmg per piped skill used this turn."
+      }
+    ]
+  }
+]
